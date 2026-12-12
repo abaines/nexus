@@ -448,7 +448,7 @@
 							"thresholds": [],
 							"details": "\nYou can spend clarity you don’t have, pushing that Heroic Resource into negative numbers to a maximum negative value equal to 1 + your Reason score. At the end of each of your turns, you take 1 damage for each negative point of clarity.\n\nWhenever you have clarity below 0, you are strained. Some psionic abilities have additional effects if you are already strained or become strained when you use them. Strained effects can still impact you even after you are no longer strained.\n\nWhenever you use an ability with a strain effect outside of combat, you can take 1d6 damage and incur the effect if you don't incur it for other reasons.",
 							"canBeNegative": true,
-							"value": 17
+							"value": 11
 						}
 					},
 					{
@@ -1707,7 +1707,7 @@
 							"thresholds": [],
 							"details": "You can spend vision to use one additional psionic ability on your turn, provided you pay the entire cost of the ability in vision. If you choose to use a psionic ability that usually costs no clarity, you must spend 1 vision to use it.",
 							"canBeNegative": false,
-							"value": 5
+							"value": 4
 						}
 					}
 				]
@@ -5990,7 +5990,7 @@
 		}
 	],
 	"state": {
-		"staminaDamage": 28,
+		"staminaDamage": 41,
 		"staminaTemp": 0,
 		"recoveriesUsed": 0,
 		"surges": 0,
@@ -6242,7 +6242,7 @@
 					}
 				],
 				"imbuements": [],
-				"count": 2
+				"count": 1
 			},
 			{
 				"id": "f486f8df-6e1f-41e0-8f6a-1d3b78b96654",
