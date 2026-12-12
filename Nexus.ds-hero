@@ -1621,7 +1621,16 @@
 								"Supernatural"
 							],
 							"count": 1,
-							"selected": []
+							"selected": [
+								{
+									"id": "perk-harmonizer",
+									"name": "Harmonizer",
+									"description": "You can make a Presence test using the Music skill to influence creatures who don’t have emotions or can’t understand you. Additionally, once during a negotiation when an ally makes an argument, you can play music to give that ally an edge on their test.",
+									"type": "Text",
+									"data": null,
+									"list": "Interpersonal"
+								}
+							]
 						}
 					},
 					{
@@ -1674,7 +1683,9 @@
 							],
 							"count": 1,
 							"selectAt": "build",
-							"selected": []
+							"selected": [
+								"Alertness"
+							]
 						}
 					},
 					{
@@ -5421,7 +5432,7 @@
 				"selected": false
 			}
 		],
-		"level": 9,
+		"level": 10,
 		"characteristics": [
 			{
 				"characteristic": "Might",
@@ -5612,7 +5623,7 @@
 											"isSignature": false,
 											"cost": 0,
 											"count": 1,
-											"level": 9,
+											"level": 10,
 											"level3": [],
 											"level6": [],
 											"level10": []
@@ -5984,7 +5995,7 @@
 		"recoveriesUsed": 3,
 		"surges": 0,
 		"victories": 11,
-		"xp": 64,
+		"xp": 72,
 		"heroTokens": 0,
 		"renown": 3,
 		"wealth": 2,
