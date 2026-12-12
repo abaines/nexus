@@ -448,7 +448,7 @@
 							"thresholds": [],
 							"details": "\nYou can spend clarity you don’t have, pushing that Heroic Resource into negative numbers to a maximum negative value equal to 1 + your Reason score. At the end of each of your turns, you take 1 damage for each negative point of clarity.\n\nWhenever you have clarity below 0, you are strained. Some psionic abilities have additional effects if you are already strained or become strained when you use them. Strained effects can still impact you even after you are no longer strained.\n\nWhenever you use an ability with a strain effect outside of combat, you can take 1d6 damage and incur the effect if you don't incur it for other reasons.",
 							"canBeNegative": true,
-							"value": 11
+							"value": 16
 						}
 					},
 					{
@@ -1150,7 +1150,7 @@
 										"trigger": "A creature is force moved",
 										"value": "2",
 										"frequency": "Per Round",
-										"used": true,
+										"used": false,
 										"replacesTags": [
 											"move"
 										]
@@ -1568,7 +1568,7 @@
 							"trigger": "A creature is force moved",
 							"value": "3",
 							"frequency": "Per Round",
-							"used": false,
+							"used": true,
 							"replacesTags": [
 								"move",
 								"move 2"
@@ -1650,7 +1650,7 @@
 										"trigger": "Start of your turn",
 										"value": "1d3 + 2",
 										"frequency": "Per Round",
-										"used": false,
+										"used": true,
 										"replacesTags": [
 											"start",
 											"start 2"
@@ -1707,7 +1707,7 @@
 							"thresholds": [],
 							"details": "You can spend vision to use one additional psionic ability on your turn, provided you pay the entire cost of the ability in vision. If you choose to use a psionic ability that usually costs no clarity, you must spend 1 vision to use it.",
 							"canBeNegative": false,
-							"value": 0
+							"value": 5
 						}
 					}
 				]
@@ -5990,24 +5990,17 @@
 		}
 	],
 	"state": {
-		"staminaDamage": 53,
+		"staminaDamage": 28,
 		"staminaTemp": 0,
-		"recoveriesUsed": 3,
+		"recoveriesUsed": 0,
 		"surges": 0,
 		"victories": 11,
-		"xp": 72,
+		"xp": 83,
 		"heroTokens": 0,
 		"renown": 3,
 		"wealth": 2,
 		"projectPoints": 0,
-		"conditions": [
-			{
-				"id": "0db77283-e6e7-4bc4-a982-1bdc04a04aa6",
-				"type": "Weakened",
-				"text": "",
-				"ends": "Until removed"
-			}
-		],
+		"conditions": [],
 		"inventory": [
 			{
 				"id": "item-buzz-balm",
@@ -6169,7 +6162,7 @@
 					}
 				],
 				"imbuements": [],
-				"count": 2
+				"count": 1
 			},
 			{
 				"id": "item-vial-of-ethereal-attack",
@@ -6387,14 +6380,14 @@
 		"hidden": false,
 		"defeated": false,
 		"tutorialMode": "Complete",
-		"inventoryText": ""
+		"inventoryText": "As a maneuver, a creature can consume a ==Life Fruit== or feed it to an [adjacent](https://steelcompendium.io/v2/Browse/rule/combat/adjacent/) willing ally.&#x20;\nWhen a creature eats a ==Life Fruit==, they restore all their [Stamina](https://steelcompendium.io/v2/Browse/rule/health/stamina/), they can end all [conditions](https://steelcompendium.io/v2/Browse/rule/combat/condition/) or effects on themselves, and they can stand up if [prone](https://steelcompendium.io/v2/Browse/condition/prone/).&#x20;\nAdditionally, if the creature desires, their aging pauses for 1d10 years. If the creature eats additional ==Life Fruit== and chooses to pause their aging, the effects don't stack. Instead, the creature gains the benefit from the ==Life Fruit== that pauses their aging for the longest time."
 	},
 	"abilityCustomizations": [
 		{
 			"abilityID": "talent-sub-2-1-1",
 			"name": "",
-			"description": "Wisps of psychic energy ripple visibly from your brain as you force the target to move using only your mind.\n\n🔸 6 squares total \\[+2 from forceful]",
-			"notes": "🔸 6 squares total \\[+2 from forceful]",
+			"description": "Wisps of psychic energy ripple visibly from your brain as you force the target to move using only your mind.\n\n🔸 7 squares total \\[+2 from forceful]",
+			"notes": "🔸 7 squares total \\[+2 from forceful]",
 			"costModifier": 0,
 			"distanceBonus": 0,
 			"damageBonus": 0,
