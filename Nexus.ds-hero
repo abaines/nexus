@@ -6437,5 +6437,7 @@
 		"732c5909-d6b3-4bb1-8f64-c76685ef1da9"
 	],
 	"isActive": true,
-	"extensionIDs": []
+	"extensionIDs": [],
+	"selectedMeleeDamageBonus": null,
+	"selectedRangedDamageBonus": null
 }
